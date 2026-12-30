@@ -71,5 +71,5 @@ def test_second_page(client:TestClient)->None:
 
 `Failed` 가 나오면 commit 은 만들어지지 않습니다. 파일은 `ruff format` 이 이미 고쳤습니다.
 
-- [ ] 파일을 열어 띄어쓰기와 빈 줄이 맞춰진 것을 보고, 같은 두 명령을 다시 실행하기. 두 훅이 `Passed` 이고 commit 이 만들어집니다
-- [ ] `git push -u origin day18-pre-commit` 으로 올리고, PR 을 열어 `CI / check` 가 통과하면 병합하기
+- [v] 파일을 열어 띄어쓰기와 빈 줄이 맞춰진 것을 보고, 같은 두 명령을 다시 실행하기. 두 훅이 `Passed` 이고 commit 이 만들어집니다
+- [v] `git push -u origin day18-pre-commit` 으로 올리고, PR 을 열어 `CI / check` 가 통과하면 병합하기
