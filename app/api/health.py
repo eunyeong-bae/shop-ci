@@ -1,6 +1,7 @@
 """API 계층: 서비스가 켜져 있는지 알려 주는 엔드포인트입니다."""
 
 import logging
+import os
 
 from fastapi import APIRouter
 
