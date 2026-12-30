@@ -28,3 +28,9 @@ def test_health(client: TestClient) -> None:
 def test_bad_requests(client: TestClient, path: str, status_code: int) -> None:
     """잘못된 요청마다 정해 둔 상태 코드로 답합니다."""
     assert client.get(path).status_code == status_code
+
+
+def test_second_page(client: TestClient) -> None:
+    """상품 목록의 둘째 쪽을 요청하면 둘째 쪽이 옵니다."""
+    response = client.get("/products", params={"category": "의자", "page": 2})
+    assert response.json()["page"] == 2

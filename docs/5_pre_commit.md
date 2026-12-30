@@ -44,7 +44,7 @@ CI 의 결과는 push 한 뒤에 나옵니다. **프리 커밋**(pre-commit)은 
 
 ## 03. 검사에 실패해 commit 이 중단되는 것 보기
 
-- [ ] `tests/test_products.py` 의 맨 아래에 다음 테스트를 그대로 붙여 넣고 저장하기. 일부러 띄어쓰기를 빠뜨린 코드입니다
+- [v] `tests/test_products.py` 의 맨 아래에 다음 테스트를 그대로 붙여 넣고 저장하기. 일부러 띄어쓰기를 빠뜨린 코드입니다
 
 ```python
 def test_second_page(client:TestClient)->None:
@@ -53,7 +53,7 @@ def test_second_page(client:TestClient)->None:
     assert response.json()["page"]==2
 ```
 
-- [ ] commit 하기
+- [v] commit 하기
 
   ```bash
   git add .
