@@ -32,8 +32,8 @@ git commit -m "주문 취소 테스트 더하기"
 git push -u origin day18-cancel-test
 ```
 
-- [ ] GitHub 의 `shop-ci` 저장소에서 **Compare & pull request** 를 누르고 **Create pull request** 를 눌러 PR 열기
-- [ ] PR 화면 아래에서 `CI / check` 가 통과하는지 보기. `CI` 는 워크플로의 이름, `check` 는 job 의 이름입니다. 아직 병합하지 않습니다. 병합은 4단계에서 합니다
+- [v] GitHub 의 `shop-ci` 저장소에서 **Compare & pull request** 를 누르고 **Create pull request** 를 눌러 PR 열기
+- [v] PR 화면 아래에서 `CI / check` 가 통과하는지 보기. `CI` 는 워크플로의 이름, `check` 는 job 의 이름입니다. 아직 병합하지 않습니다. 병합은 4단계에서 합니다
 
 ## 03. CI 를 일부러 실패시키고 고치기
 
