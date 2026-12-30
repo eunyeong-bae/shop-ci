@@ -14,3 +14,8 @@ repos:
 
       # TODO 6: 포맷을 맞추는 훅을 더합니다. id 는 ruff-format, name 은 ruff format, 명령은 uv run ruff format 입니다
       # 형식: 위의 ruff-check 훅처럼 다섯 줄을 적고, 들여쓰기도 똑같이 맞춥니다
+      - id: ruff-format
+        name: ruff format
+        entry: uv run ruff format
+        language: system  # 내 컴퓨터에 있는 명령을 그대로 실행합니다
+        types: [python]  # 파이썬 파일만 검사합니다
