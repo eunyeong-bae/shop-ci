@@ -78,4 +78,4 @@ uv run pytest
 | 타입 검사 | `uv run mypy app` | `uv run mypy app` |
 | 테스트 | `uv run pytest` | `uv run pytest` |
 
-- [ ] 네 명령을 차례로 실행해 모두 통과하는지 보기
+- [v] 네 명령을 차례로 실행해 모두 통과하는지 보기

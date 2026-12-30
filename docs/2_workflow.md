@@ -54,14 +54,14 @@ books:
 
 ## 03. 직접 하기
 
-- [ ] TODO 3: `.github/workflows/ci.yml` 의 `on` 에 워크플로를 실행할 이벤트 적기
-- [ ] TODO 4: `steps` 의 맨 아래에 세 검사를 step 으로 더하기. 명령은 1단계 교재 05절 표의 CI 칸에 있습니다
+- [v] TODO 3: `.github/workflows/ci.yml` 의 `on` 에 워크플로를 실행할 이벤트 적기
+- [v] TODO 4: `steps` 의 맨 아래에 세 검사를 step 으로 더하기. 명령은 1단계 교재 05절 표의 CI 칸에 있습니다
 
 ## 04. 새 GitHub 저장소에 올리기
 
 러너는 GitHub 저장소에 있는 파일만 받습니다. 그래서 패키지 파일 `pyproject.toml`, `uv.lock`, `.python-version` 도 함께 올립니다.
 
-- [ ] `shop-ci` 폴더의 맨 위에 패키지 파일 셋이 있는지 보기. `README.md` 02절에서 복사한 파일입니다. 없으면 터미널의 `shop-ci` 폴더에서 아래 명령으로 복사합니다
+- [v] `shop-ci` 폴더의 맨 위에 패키지 파일 셋이 있는지 보기. `README.md` 02절에서 복사한 파일입니다. 없으면 터미널의 `shop-ci` 폴더에서 아래 명령으로 복사합니다
 
   ```bash
   cp ../sesac-step3-practice/pyproject.toml .
@@ -69,8 +69,8 @@ books:
   cp ../sesac-step3-practice/.python-version .
   ```
 
-- [ ] GitHub 에서 `shop-ci` 저장소를 README 없이 빈 채로 만들기. **Public** 으로 만듭니다
-- [ ] 터미널의 `shop-ci` 폴더에서 새 저장소와 잇고 올릴 파일 고르기. `사용자이름` 은 내 GitHub 사용자 이름입니다
+- [v] GitHub 에서 `shop-ci` 저장소를 README 없이 빈 채로 만들기. **Public** 으로 만듭니다
+- [v] 터미널의 `shop-ci` 폴더에서 새 저장소와 잇고 올릴 파일 고르기. `사용자이름` 은 내 GitHub 사용자 이름입니다
 
   ```bash
   git init
@@ -80,7 +80,7 @@ books:
   git status
   ```
 
-- [ ] 목록에 `.github/workflows/ci.yml` 과 패키지 파일 셋이 있고 `.env` 가 없는지 본 뒤 올리기
+- [v] 목록에 `.github/workflows/ci.yml` 과 패키지 파일 셋이 있고 `.env` 가 없는지 본 뒤 올리기
 
   ```bash
   git commit -m "쇼핑몰 서비스와 CI 워크플로"
@@ -89,12 +89,12 @@ books:
 
 ## 05. Actions 에서 결과 보기
 
-- [ ] GitHub 의 `shop-ci` 저장소에서 **Actions** 탭을 열고, 방금 올린 commit 의 실행을 눌러 `check` 를 열기
-- [ ] 여섯 step 이 차례로 통과하는지 보기. 1분쯤 걸립니다
+- [v] GitHub 의 `shop-ci` 저장소에서 **Actions** 탭을 열고, 방금 올린 commit 의 실행을 눌러 `check` 를 열기
+- [v] 여섯 step 이 차례로 통과하는지 보기. 1분쯤 걸립니다
 
 <img src="images/actions_run.webp" width="720" alt="GitHub Actions 의 실행 화면. check job 에서 저장소 받기, uv 설치, 의존성 설치, ruff, mypy, pytest 가 모두 통과함">
 
-- [ ] `pytest` 를 눌러 펼쳐, 내 컴퓨터와 같은 결과가 나오는지 보기
+- [v] `pytest` 를 눌러 펼쳐, 내 컴퓨터와 같은 결과가 나오는지 보기
 
 | 보이는 것 | 확인할 곳 |
 |---|---|
