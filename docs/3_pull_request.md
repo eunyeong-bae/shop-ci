@@ -46,13 +46,13 @@ git push -u origin day18-cancel-test
 
 하나마다 아래 순서로 합니다.
 
-- [ ] 바꾼 뒤 `git commit -am "바꾼 내용"`, `git push` 로 올리기. 메시지는 "재고 확인 조건 바꾸기" 처럼 바꾼 내용을 적습니다
-- [ ] PR 화면에서 실패한 `CI / check` 를 누르고, 실패한 step 의 로그 읽기
+- [v] 바꾼 뒤 `git commit -am "바꾼 내용"`, `git push` 로 올리기. 메시지는 "재고 확인 조건 바꾸기" 처럼 바꾼 내용을 적습니다
+- [v] PR 화면에서 실패한 `CI / check` 를 누르고, 실패한 step 의 로그 읽기
 
 <img src="images/actions_fail.webp" width="720" alt="GitHub Actions 의 실패 로그. pytest step 의 끝에 FAILED tests/test_orders.py::test_order_stock[4-200-0] - assert 409 == 200 이 보임">
 
-- [ ] 실패한 step 의 명령을 `shop-ci` 폴더에서 실행해, 내 컴퓨터에서도 같은 실패가 나오는지 보기
-- [ ] 코드를 고쳐 다시 통과하는지 본 뒤 commit 하고 push 하기. PR 이 다시 통과합니다
+- [v] 실패한 step 의 명령을 `shop-ci` 폴더에서 실행해, 내 컴퓨터에서도 같은 실패가 나오는지 보기
+- [v] 코드를 고쳐 다시 통과하는지 본 뒤 commit 하고 push 하기. PR 이 다시 통과합니다
 
 로그는 끝에서부터 읽습니다.
 
